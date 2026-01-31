@@ -1,0 +1,28 @@
+###
+GET http://localhost:8081/api/books
+
+###
+POST http://localhost:8081/api/books
+Content-Type: application/json
+
+{
+    "isbn":"234567",
+    "title":"Programando Angular con Cesar",
+    "author":"Cesar Augusto Diaz"
+}
+
+###
+PUT http://localhost:8081/api/books/123456
+Content-Type: application/json
+
+{
+    "isbn":"123456",
+    "title":"Programando Java con Carolina",
+    "author":"Carolina Gil"
+}
+
+###
+GET http://localhost:8081/api/books/123456
+
+###
+DELETE http://localhost:8081/api/books/234567
